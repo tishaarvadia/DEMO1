@@ -1,2 +1,18 @@
 # DEMO1
-This is my first git project
+
+## About
+This is my first GitHub project.
+
+## About Me
+I am a MCA student learning programming
+and web development.
+
+## Skills
+- HTML
+- CSS
+- JavaScript
+- Python
+- React
+
+## Goal
+To become a professional developer.
